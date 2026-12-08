@@ -1,14 +1,14 @@
-const http = require('http');
-
-const server = http.createServer((req , res) => {
-    if(req.method == 'GET'){
-        res.writeHead(200 , {'Content-Type' : 'text/plain'});
-        res.end("Hello World")
-    
-    }
-});
+const express = require('express')
 
 
-server.listen(8000 , () => {
-    console.log("Server is running on port 8000");
-});
+const app = app.post("/post" , async(req , res) => {
+    console.log(req.body);
+})
+
+app.get("/get" , async(req , res) => {
+    post;
+})
+
+app.listen(3000 , () => {
+    console.log("Server is runninng on port 3000")
+})

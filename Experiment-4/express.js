@@ -23,7 +23,7 @@ const users = [
   { id: "8", name: "abc", email: "abc@example.com" },
 ];
 
-// Resolvers
+
 const root = {
   hello: () => "Hello, GraphQL!",
 

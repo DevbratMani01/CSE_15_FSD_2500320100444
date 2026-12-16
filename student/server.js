@@ -10,7 +10,7 @@ const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/studentdb'
 app.use(express.json());
 app.use('/students', studentRoutes);
 
-// 404 for unknown routes
+
 app.use((req, res) => res.status(404).json({ message: 'Route not found' }));
 
 // Central error handler

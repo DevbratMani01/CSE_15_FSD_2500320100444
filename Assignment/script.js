@@ -11,7 +11,7 @@
 // global.Lnumber="51";
 // console.log(global.Lnumber);
 // process.on('exit',function(){
-// console.log('good')
+
 
 const shyam = require("./xyz");
 console.log("Hello",shyam)

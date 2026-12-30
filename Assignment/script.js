@@ -8,8 +8,7 @@
 // console.debug("Tis is a debug message");
 // console.log(process.platform);
 // console.log(global.Lnumber);
-// global.Lnumber="51";
-// console.log(global.Lnumber);
+// global.Lnumber="51";// console.log(global.Lnumber);
 
 
 

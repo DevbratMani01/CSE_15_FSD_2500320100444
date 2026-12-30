@@ -10,7 +10,7 @@
 // console.log(global.Lnumber);
 // global.Lnumber="51";
 // console.log(global.Lnumber);
-// process.on('exit',function(){
+
 
 
 const shyam = require("./xyz");

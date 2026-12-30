@@ -12,6 +12,6 @@
 // console.log(global.Lnumber);
 // process.on('exit',function(){
 // console.log('good')
-
+// })  //when we exit then it will run
 const shyam = require("./xyz");
 console.log("Hello",shyam)
